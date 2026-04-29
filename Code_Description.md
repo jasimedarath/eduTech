@@ -2,6 +2,20 @@
 
 This document explains what each component in `components/` does, including key props and important behavior.
 
+## AI-First Usage (Read This First)
+
+If your goal is low-token AI edits as the app grows, do not start from this full file.
+
+- Primary compact context: `AI_CONTEXT_MIN.md`
+- Reusable task prompt: `AI_PROMPT_TEMPLATE.md`
+- Use this file only when you need deeper component-level detail.
+
+Recommended workflow for AI assistants:
+
+1. Read `AI_CONTEXT_MIN.md`
+2. Read only task-relevant files
+3. Use this file as a secondary reference for component details
+
 ## Scope
 
 - Analyzed all files under `components/`
