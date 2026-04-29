@@ -10,7 +10,7 @@ export default function HomePage() {
           <div className="max-w-xl">
             <Logo />
             <h1 className="mt-6 text-4xl font-semibold leading-tight md:text-5xl">
-              AI learning for middle school classrooms across India.
+              AI assisted learning platform.
             </h1>
             <p className="mt-4 text-base text-stone-600 md:text-lg">
               EquipAI helps teachers generate learning content and gives students a friendly AI tutor, mobile-first practice, and offline progress tracking.
